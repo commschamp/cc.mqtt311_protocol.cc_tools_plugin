@@ -3,6 +3,6 @@
     "desc" : [
         "MQTT v3.1.1 protocol."
     ],
-    "version": "v3.0.8",
+    "version": "v3.1",
     "type" : "protocol"
 }
